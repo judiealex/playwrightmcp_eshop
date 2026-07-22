@@ -268,7 +268,7 @@ test('eShop_E2ETest', async () => {
   // Click on the Cart icon with improved handling
   console.log('Attempting to open cart...');
   try {
-    // Refresh page to ensure clean state
+    // Refresh page to ensure clean stategit status
    // await page.reload();
    //await page.waitForLoadState('networkidle');
     
@@ -673,6 +673,8 @@ catch(error)
     const firstSuggestion = await page.locator('.address-suggestion-item').first();
     await firstSuggestion.click();
     console.log('Clicked on the first address suggestion');
+
+   /* //Entering some additional details in the address form*/
   
 // Close the browser only after all verifications are complete
   await browser.close();
